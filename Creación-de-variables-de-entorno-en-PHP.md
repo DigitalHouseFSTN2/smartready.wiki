@@ -18,9 +18,9 @@ variable DATA_SOURCE, y obtener su resultado, de la siguiente forma:
 
   $data_source = getenv("DATA_SOURCE");
 
-Ej. dentro de archivo httpd.conf existente en C:\xampp\apache\conf
+Ej. dentro de archivo httpd.conf existente en C:\xampp\apache\conf se debera agregar la siguientes lineas :
 
-** # Variable de entorno para seteo de Base de Datos o Json
+# Variable de entorno para seteo de Base de Datos o Json
 Include conf/extra/datasource.conf
 
 Importante >  Reiniciar al servidor PHP para que los cambios tengan efecto
